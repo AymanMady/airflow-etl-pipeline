@@ -14,3 +14,4 @@ applying) in this project. Each note is self-contained.
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
 - [Orchestration best practices](orchestration-best-practices.md) — designing DAGs that are easy to operate
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
+- [Handling personal data](pii-handling.md) — minimisation, pseudonymisation and access
