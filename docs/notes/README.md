@@ -16,3 +16,4 @@ applying) in this project. Each note is self-contained.
 - [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
 - [Handling personal data](pii-handling.md) — minimisation, pseudonymisation and access
 - [Data contracts](data-contracts.md) — agreeing on schema and semantics with producers
+- [CI for data projects](ci-for-data-projects.md) — what to run on every pull request
