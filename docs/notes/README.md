@@ -13,3 +13,4 @@ applying) in this project. Each note is self-contained.
 - [Medallion architecture](medallion-architecture.md) — bronze, silver and gold layers
 - [Logging in pipelines](logging-in-pipelines.md) — logs that help at 3 a.m.
 - [Orchestration best practices](orchestration-best-practices.md) — designing DAGs that are easy to operate
+- [Surrogate keys](surrogate-keys.md) — why and how to generate warehouse keys
