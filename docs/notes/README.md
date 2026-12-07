@@ -18,3 +18,4 @@ applying) in this project. Each note is self-contained.
 - [Data contracts](data-contracts.md) — agreeing on schema and semantics with producers
 - [CI for data projects](ci-for-data-projects.md) — what to run on every pull request
 - [SQL style guide](sql-style-guide.md) — conventions for readable queries
+- [Time zones](timezones.md) — storing and converting timestamps correctly
