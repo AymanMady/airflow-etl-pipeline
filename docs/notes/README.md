@@ -20,3 +20,4 @@ applying) in this project. Each note is self-contained.
 - [SQL style guide](sql-style-guide.md) — conventions for readable queries
 - [Time zones](timezones.md) — storing and converting timestamps correctly
 - [dbt model layering](dbt-model-layers.md) — staging, intermediate and marts and what belongs in each
+- [Spark join strategies](spark-join-strategies.md) — broadcast, sort-merge and shuffle hash joins
